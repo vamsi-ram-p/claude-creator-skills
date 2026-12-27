@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<script src="../../lib/p5.min.js"></script>
+<script src="../../lib/p5.brush.js"></script>
+<style>html,body{margin:0;background:#0b0d16;overflow:hidden}</style></head>
+<body><script>
+// Dark room, silhouette, lantern. ?stage=N draws layers 1..N (for the paint-in reveal).
+const STAGE = +(new URLSearchParams(location.search).get("stage") || 9);
+const W = 1080, H = 1920;
+function setup() {
+  createCanvas(W, H, WEBGL);
+  pixelDensity(1);
+  randomSeed(7); brush.seed(7);
+  translate(-W / 2, -H / 2);
+  background("#0b0d16");
+  brush.noStroke();
+
+  const solid = (c, n) => { for (let i = 0; i < n; i++) brush.fill(c, 255); };
+  if (STAGE >= 1) { // 1. walls: deep indigo washes
+    brush.fillBleed(0.25);
+    brush.fill("#1c2246", 230); brush.rect(-60, -60, W + 120, 1460);
+    brush.fill("#151a38", 200); brush.rect(-60, 250, 560, 1150);
+    brush.fill("#262d58", 170); brush.rect(560, 80, 580, 1300);
+  }
+  if (STAGE >= 2) { // 2. window with moonlight + stars
+    brush.fillBleed(0.1);
+    brush.fill("#3d5b92", 255); brush.rect(640, 240, 300, 430);
+    brush.fill("#6f90c4", 150); brush.rect(660, 260, 260, 390);
+    brush.fill("#dfe9fa", 230); brush.circle(850, 345, 40);
+    brush.noFill();
+    brush.set("charcoal", "#0b0d16", 2.4);
+    brush.rect(640, 240, 300, 430); brush.line(790, 240, 790, 670); brush.line(640, 455, 940, 455);
+    brush.set("HB", "#f4f7ff", 0.6);
+    for (let i = 0; i < 12; i++) { const x = random(670, 910), y = random(270, 640); brush.line(x, y, x + 3, y + 3); }
+  }
+  if (STAGE >= 3) { // 3. floor + boards
+    brush.noStroke(); brush.fillBleed(0.12);
+    brush.fill("#2b2333", 255); brush.rect(-60, 1400, W + 120, 600);
+    brush.noFill(); brush.set("charcoal", "#110d15", 1.3);
+    brush.line(-20, 1400, W + 20, 1400);
+    for (let i = 0; i < 7; i++) brush.line(-20, 1480 + i * 70, W + 20, 1470 + i * 74);
+  }
+  if (STAGE >= 4) { // 4. armchair (silhouette) facing the viewer
+    brush.noStroke(); brush.fillBleed(0.03);
+    for (let i = 0; i < 3; i++) {
+      brush.fill("#1d1518", 255);
+      brush.polygon([[262,1010],[300,968],[420,952],[540,968],[578,1010],[588,1300],[252,1300]]); // back
+      brush.polygon([[196,1206],[300,1196],[306,1312],[206,1318]]);   // his right armrest (viewer left)
+      brush.polygon([[540,1196],[644,1206],[634,1318],[534,1312]]);   // his left armrest (viewer right)
+      brush.polygon([[226,1296],[614,1296],[624,1372],[216,1372]]);   // seat front
+      brush.rect(228, 1370, 20, 96); brush.rect(592, 1370, 20, 96);  // legs
+    }
+  }
+  if (STAGE >= 5) { // 5. the man: head bowed, hands on the armrests, cigarette + whiskey glass
+    brush.noStroke(); brush.fillBleed(0.02);
+    for (let i = 0; i < 3; i++) {
+      brush.fill("#030305", 255);
+      brush.circle(420, 1062, 50);                                                        // bowed head
+      brush.polygon([[400,1100],[440,1100],[446,1128],[394,1128]]);                       // neck
+      brush.polygon([[318,1132],[522,1132],[536,1176],[500,1300],[340,1300],[304,1176]]); // torso
+      brush.polygon([[318,1134],[350,1150],[300,1222],[262,1236],[250,1212],[290,1168]]); // right arm -> armrest
+      brush.polygon([[522,1134],[490,1150],[540,1222],[578,1236],[590,1212],[550,1168]]); // left arm -> armrest
+      brush.polygon([[340,1290],[500,1290],[506,1350],[334,1350]]);                       // lap
+      brush.rect(344, 1340, 44, 124); brush.rect(452, 1340, 44, 124);                     // shins
+      brush.rect(330, 1452, 64, 20); brush.rect(446, 1452, 64, 20);                       // shoes
+    }
+    brush.noFill(); brush.set("2B", "#030305", 2);
+    brush.line(380, 1030, 452, 1022); brush.line(372, 1046, 465, 1040);                  // hair
+    // whiskey glass in his left hand (viewer right), resting on the armrest
+    brush.noStroke(); brush.fill("#c98a3a", 230); brush.rect(574, 1196, 30, 22);         // whiskey
+    brush.fill("#8fa3c4", 120); brush.rect(572, 1176, 34, 20);                           // glass top
+    brush.noFill(); brush.set("HB", "#cfd9ea", 0.8); brush.rect(572, 1176, 34, 44);
+    // cigarette in his right hand (viewer left)
+    brush.set("HB", "#efe8dc", 1.6); brush.line(252, 1222, 214, 1216);
+    brush.noStroke(); brush.fill("#ff6a2a", 255); brush.circle(212, 1216, 5);
+  }
+  if (STAGE >= 6) { // 6. lantern on the floor beside the chair
+    brush.noStroke(); brush.fillBleed(0.04);
+    for (let i = 0; i < 2; i++) {
+      brush.fill("#3a2a18", 255); brush.rect(692, 1402, 96, 22); brush.rect(702, 1272, 76, 12);
+      brush.fill("#ffcf73", 255); brush.rect(706, 1287, 68, 112);
+    }
+    brush.fill("#fff6d6", 255); brush.circle(740, 1345, 15);
+    brush.noFill(); brush.set("charcoal", "#1a120a", 1.5);
+    brush.rect(702, 1282, 76, 122); brush.line(740, 1282, 740, 1402);
+    brush.circle(740, 1252, 18);
+  }
+  if (STAGE >= 7) { // 7. small broken heart drawn in the window's mist
+    brush.noFill(); brush.set("HB", "#f4f7ff", 1);
+    const hx = 712, hy = 585;
+    const heart = (dx) => { brush.line(hx + dx, hy - 10, hx + dx * 2 - 22 * Math.sign(dx || -1), hy - 30); };
+    brush.line(hx - 4, hy - 10, hx - 26, hy - 30); brush.line(hx - 26, hy - 30, hx - 44, hy - 10); brush.line(hx - 44, hy - 10, hx - 4, hy + 30);
+    brush.line(hx + 4, hy - 10, hx + 26, hy - 30); brush.line(hx + 26, hy - 30, hx + 44, hy - 10); brush.line(hx + 44, hy - 10, hx + 4, hy + 30);
+    brush.set("HB", "#f4f7ff", 0.8);
+    brush.line(hx - 4, hy - 10, hx + 3, hy + 3); brush.line(hx + 3, hy + 3, hx - 3, hy + 14); brush.line(hx - 3, hy + 14, hx + 2, hy + 28);
+  }
+  window.__done = true;
+}
+</script></body></html>
