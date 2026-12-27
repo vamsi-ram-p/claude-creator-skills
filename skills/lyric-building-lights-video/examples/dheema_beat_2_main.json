@@ -1,0 +1,183 @@
+{
+ "audio": "song.mp3",
+ "audio_start": 156.19,
+ "duration": 12.86,
+ "beats_file": "beatsC.json",
+ "hits_file": "hitsC.json",
+ "lights_mode": "build",
+ "output": "out.mp4",
+ "scenes": [
+  {
+   "name": "close",
+   "dark": "DH-close-dark.png",
+   "lit": "DH-close-lit.png",
+   "text_x": 0.225,
+   "text_max_w": 0.4,
+   "text_y": 0.2,
+   "light_region": [
+    0.44,
+    0.98,
+    0.3,
+    0.75
+   ],
+   "min_light_area": 150,
+   "back_per_hit": 3,
+   "min_back_area": 60
+  },
+  {
+   "name": "wide",
+   "dark": "DH-wide-dark.png",
+   "lit": "DH-wide-lit.png",
+   "text_x": 0.5,
+   "text_max_w": 0.62,
+   "text_y": 0.17,
+   "min_light_area": 90,
+   "light_order": "random",
+   "base_frac": 0.33,
+   "light_region": [
+    0.0,
+    1.0,
+    0.0,
+    0.88
+   ]
+  }
+ ],
+ "cuts": [
+  {
+   "t": 0,
+   "scene": "close"
+  },
+  {
+   "t": 7.91,
+   "scene": "wide"
+  }
+ ],
+ "big_words": [
+  "WORD1",
+  "WORD2",
+  "WORD3",
+  "WORD4",
+  "WORD5"
+ ],
+ "words": [
+  {
+   "t": 0.43,
+   "word": "WORD6",
+   "size": "S"
+  },
+  {
+   "t": 0.88,
+   "word": "WORD7",
+   "size": "M"
+  },
+  {
+   "t": 2.72,
+   "word": "WORD8",
+   "size": "M"
+  },
+  {
+   "t": 3.02,
+   "word": "WORD9",
+   "size": "M"
+  },
+  {
+   "t": 4.54,
+   "word": "WORD10",
+   "size": "M"
+  },
+  {
+   "t": 4.84,
+   "word": "WORD3",
+   "size": "L"
+  },
+  {
+   "t": 7.91,
+   "word": "WORD6",
+   "size": "S"
+  },
+  {
+   "t": 8.25,
+   "word": "WORD11",
+   "size": "M"
+  },
+  {
+   "t": 10.05,
+   "word": "WORD12",
+   "size": "M"
+  },
+  {
+   "t": 11.91,
+   "word": "WORD13",
+   "size": "M"
+  },
+  {
+   "t": 12.23,
+   "word": "WORD4",
+   "size": "L",
+   "end": 12.809999999999995
+  }
+ ],
+ "resets": [
+  0.0
+ ],
+ "light_phases": [
+  {
+   "from": 0,
+   "to": 99,
+   "on": "beats",
+   "per_hit": 3
+  }
+ ],
+ "min_light_area": 220,
+ "light_colors": [
+  {
+   "rgb": "warm",
+   "w": 4
+  },
+  {
+   "rgb": [
+    255,
+    70,
+    170
+   ],
+   "w": 2
+  },
+  {
+   "rgb": [
+    70,
+    220,
+    255
+   ],
+   "w": 2
+  },
+  {
+   "rgb": [
+    180,
+    110,
+    255
+   ],
+   "w": 1
+  },
+  {
+   "rgb": [
+    255,
+    60,
+    60
+   ],
+   "w": 1
+  },
+  {
+   "rgb": [
+    150,
+    255,
+    120
+   ],
+   "w": 1
+  }
+ ],
+ "fade_in": 0.03,
+ "fade_out": 0.3,
+ "color_gain": 1.6,
+ "glow": 0.8,
+ "_note": "Example timing from a real section. Lyrics replaced with WORD1, WORD2, ... ; put your own words and files here."
+}

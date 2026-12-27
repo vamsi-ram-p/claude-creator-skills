@@ -1,0 +1,236 @@
+{
+ "_note": "Example timing from a real section. Lyrics replaced with WORD1, WORD2, ... ; put your own words and files here.",
+ "audio": "song.mp3",
+ "audio_start": 33,
+ "duration": 25,
+ "beats_file": "beats.json",
+ "output": "out.mp4",
+ "scenes": [
+  {
+   "name": "close",
+   "dark": "close_dark.webp",
+   "lit": "close_lit.webp",
+   "text_x": 0.355
+  },
+  {
+   "name": "wide",
+   "dark": "wide_dark.webp",
+   "lit": "wide_lit.webp",
+   "text_x": 0.5
+  }
+ ],
+ "cuts": [
+  {
+   "t": 0,
+   "scene": "close"
+  },
+  {
+   "t": 10.3,
+   "scene": "wide"
+  },
+  {
+   "t": 12.62,
+   "scene": "close"
+  },
+  {
+   "t": 14.42,
+   "scene": "wide"
+  },
+  {
+   "t": 16.7,
+   "scene": "close"
+  },
+  {
+   "t": 18.55,
+   "scene": "wide"
+  },
+  {
+   "t": 20.87,
+   "scene": "close"
+  },
+  {
+   "t": 22.67,
+   "scene": "wide"
+  }
+ ],
+ "big_words": [
+  "WORD1",
+  "WORD2",
+  "WORD3"
+ ],
+ "light_levels": [
+  {
+   "from": 0,
+   "to": 1.7,
+   "start": 0.25,
+   "end": 0.25
+  },
+  {
+   "from": 1.7,
+   "to": 8.4,
+   "start": 0.25,
+   "end": 0.6
+  }
+ ],
+ "light_base": 0.42,
+ "words": [
+  {
+   "t": 0.2,
+   "word": "WORD1",
+   "size": "L",
+   "end": 1.65
+  },
+  {
+   "t": 8.45,
+   "word": "WORD1",
+   "size": "L"
+  },
+  {
+   "t": 9.5,
+   "word": "WORD2",
+   "size": "L"
+  },
+  {
+   "t": 10.3,
+   "word": "WORD2",
+   "size": "L"
+  },
+  {
+   "t": 10.95,
+   "word": "WORD4",
+   "size": "S"
+  },
+  {
+   "t": 11.3,
+   "word": "WORD5",
+   "size": "S"
+  },
+  {
+   "t": 11.7,
+   "word": "WORD6",
+   "size": "M"
+  },
+  {
+   "t": 12.12,
+   "word": "WORD7",
+   "size": "S"
+  },
+  {
+   "t": 12.62,
+   "word": "WORD1",
+   "size": "L"
+  },
+  {
+   "t": 13.55,
+   "word": "WORD2",
+   "size": "L"
+  },
+  {
+   "t": 14.42,
+   "word": "WORD8",
+   "size": "M"
+  },
+  {
+   "t": 14.68,
+   "word": "WORD9",
+   "size": "S"
+  },
+  {
+   "t": 14.88,
+   "word": "WORD10",
+   "size": "M"
+  },
+  {
+   "t": 15.38,
+   "word": "WORD3",
+   "size": "L"
+  },
+  {
+   "t": 15.65,
+   "word": "WORD11",
+   "size": "S"
+  },
+  {
+   "t": 15.9,
+   "word": "WORD12",
+   "size": "M",
+   "end": 16.45
+  },
+  {
+   "t": 16.7,
+   "word": "WORD1",
+   "size": "L"
+  },
+  {
+   "t": 17.75,
+   "word": "WORD2",
+   "size": "L"
+  },
+  {
+   "t": 18.55,
+   "word": "WORD2",
+   "size": "L"
+  },
+  {
+   "t": 19.2,
+   "word": "WORD4",
+   "size": "S"
+  },
+  {
+   "t": 19.55,
+   "word": "WORD5",
+   "size": "S"
+  },
+  {
+   "t": 19.95,
+   "word": "WORD6",
+   "size": "M"
+  },
+  {
+   "t": 20.37,
+   "word": "WORD7",
+   "size": "S"
+  },
+  {
+   "t": 20.87,
+   "word": "WORD1",
+   "size": "L"
+  },
+  {
+   "t": 21.8,
+   "word": "WORD2",
+   "size": "L"
+  },
+  {
+   "t": 22.67,
+   "word": "WORD8",
+   "size": "M"
+  },
+  {
+   "t": 22.93,
+   "word": "WORD9",
+   "size": "S"
+  },
+  {
+   "t": 23.13,
+   "word": "WORD10",
+   "size": "M"
+  },
+  {
+   "t": 23.63,
+   "word": "WORD3",
+   "size": "L"
+  },
+  {
+   "t": 23.9,
+   "word": "WORD11",
+   "size": "S"
+  },
+  {
+   "t": 24.15,
+   "word": "WORD12",
+   "size": "M",
+   "end": 24.85
+  }
+ ]
+}
