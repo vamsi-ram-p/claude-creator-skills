@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Avatara Ink · Muse prompts</title>
+<meta name="claude:search" content="A copy-paste prompt page for painting the ten avatars of Vishnu in a clean sumi-ink and gold style, then animating them into one looping lyric reel. Each avatar card has a Copy button, with Copy-all buttons for pictures and morph clips. Cream paper, black brush and gold accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Sanskrit&family=Hind:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efe7d6,#121110);--ink:light-dark(#141210,#efe7d6);--gold:#b8862b;--blue:#1f3a6b;--card:light-dark(#fbf6ea,#1c1a17);--line:light-dark(#d8ccb2,#33302a);--mute:light-dark(#5d5346,#a99e8d)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Hind,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-width:1000px;margin:auto}
+h1,h2{font-family:"Tiro Devanagari Sanskrit",serif;font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(40px,7vw,72px)}h1 span{color:var(--gold)}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
+.sl{font-family:"Tiro Devanagari Sanskrit",serif;font-size:clamp(18px,2.6vw,24px);margin:16px 0 4px}
+.tr{color:var(--mute);font-style:italic;margin:0}
+p.lead{max-width:60ch}
+button{font:600 15px Hind,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);cursor:pointer}
+button.ok{background:var(--gold);color:#fff}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.top button{background:var(--gold);color:#fff}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.how div{background:var(--card);border:1px solid var(--line);padding:14px;border-radius:12px;font-size:15px}.how b{display:block;color:var(--gold)}
+.shot{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0}
+.shot h3{margin:0 0 4px;font-size:19px}.shot h3 span{color:var(--gold)}
+.ly{font-family:"Tiro Devanagari Sanskrit",serif;color:var(--blue);margin:0 0 10px}
+@media (prefers-color-scheme:dark){.ly{color:#9db6e8}}
+.piece{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:start;border-top:1px dashed var(--line);padding-top:10px;margin-top:10px}
+.piece p{margin:0;font-size:15px}.id{font:600 13px ui-monospace,monospace;background:var(--ink);color:var(--bg);padding:3px 8px;border-radius:6px}
+.tm{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border-radius:12px}.tm th,.tm td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}.tm .dv{font-family:"Tiro Devanagari Sanskrit",serif;white-space:normal}
+#tlist{overflow-x:auto}
+@media(max-width:700px){.how{grid-template-columns:1fr}.piece{grid-template-columns:1fr}.piece button{justify-self:start}}
+</style></head><body>
+
+<section class="band"><div class="wrap">
+<h1>Avatara <span>Ink</span></h1>
+<p class="sl">हंसः कूर्मश्च मत्स्यश्च प्रादुर्भावा द्विजोत्तम ।<br>वराहो नरसिंहश्च वामनो राम एव च ।<br>रामो दाशरथिश्चैव सात्वतः कल्किरेव च ॥</p>
+<p class="tr">Mahābhārata, Śānti Parva (Nārāyaṇīya)</p>
+<p class="lead">The ten prādurbhāvas of Vishnu painted as Japanese sumi-ink brushwork, with gold leaf and one indigo accent, on handmade cream paper. Each avatar flows into the next through an ink swirl, and the sloka is written in brush lettering as each one appears.</p>
+<div class="top"><button id="all">Copy all pictures for Muse</button><button id="gem">Copy for Gemini (one by one)</button><button id="allv">Copy all morph clips for Muse</button></div>
+<div class="how">
+<div><b>1 · Paint</b>Muse: paste "Copy all pictures". Gemini: attach the Gemini file (or paste "Copy for Gemini") and type <i>next</i> after each image. You get 11 images: AV00 (Maha Vishnu) and AV01 to AV10, all at the same size and position on plain cream paper.</div>
+<div><b>2 · Morph</b>Paste the morph prompts. They make 12 clips: Maha Vishnu → Hamsa → … → Kalki → back to Maha Vishnu, then a short blessing finale.</div>
+<div><b>3 · Send zips</b>Send both zips. The chant runs 45 s (1:23–2:08 of the male chant), so each avatar gets about 4.5 s. If we speed the chant up 1.5×, that becomes a 30 s Reel and each avatar gets 3 s. These clips are timed so both work.</div>
+</div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>Pictures</h2><div id="list"></div>
+<h2 style="margin-top:36px">Timing</h2>
+<p class="lead">From your taps on the male chant (1:23–2:08). Each swirl finishes exactly as that avatar's name is sung. In the edit I keep each clip's swirl at normal speed and stretch or loop the calm part to fill the gap.</p>
+<div id="tlist"></div>
+<h2 style="margin-top:36px">Morph clips</h2>
+<p class="lead">If Muse lets you set a first and last frame, use the two pictures named in the prompt. If it only takes one picture, use the first one and the prompt ends the clip in a full ink swirl, which I'll use as the cut.</p>
+<div id="vlist"></div>
+</div></section>
+
+<script>
+{
+const STYLE=`STYLE: Avatara Ink, clean minimal version. Elegant modern sumi-e ink illustration on smooth warm cream paper (#EFE7D6) with a very faint paper grain. The figure is drawn with FEW, confident, flowing black ink brushstrokes (#141210): solid black silhouette masses for hair, body and animal forms, thin graceful outlines elsewhere, and generous bare paper inside the shapes. Only a light scatter of ink droplets, no heavy splatter, no clutter. Accents in rich shining gold leaf (#B8862B) with a soft metallic sheen for crowns, jewellery, weapons and halos, plus one small touch of deep indigo blue (#1F3A6B) as divine skin where skin shows. Absolutely no background scenery: one full-body figure alone on plain paper with a soft ink ground shadow, centred, filling the middle 70% of the frame, with clear empty paper above for lyrics. Graceful dance-like pose, serene and devotional, premium museum-quality finish, crisp and readable on a phone screen. Vertical 9:16. No text, letters, numbers, logos, signatures or watermark anywhere.`;
+const CAST=`CAST: Lord Vishnu in each of his avatars. Wherever he has a human form: serene closed or half-closed eyes, gentle smile, gold kirita crown, gold ornaments, vaishnava urdhva-pundra tilaka on the forehead, a gold Kaustubha jewel on the chest. Keep the same face, line weight and gold treatment in every picture so all ten look like one series by one painter.`;
+const S=[
+['Maha Vishnu · the source','ॐ नमो नारायणाय (opening, no lyric)','Maha Vishnu rupam: majestic four-armed Lord Vishnu standing upright and calm on a gold lotus, indigo-blue skin touch, tall ornate gold kirita crown, half-closed serene eyes; upper right hand holds a spinning gold Sudarshana chakra, upper left the gold Panchajanya conch, lower left rests on the gold Kaumodaki gada, lower right raised in abhaya mudra (blessing); yellow-gold pitambara in loose brush strokes, a vanamala garland in ink; behind him the five-hooded serpent Adishesha drawn as a canopy in a few bold black ink strokes; a thin gold halo circle behind his head.','Maha Vishnu slowly opens his eyes; the gold halo brightens and the chakra turns once; Adishesha\'s hoods sway gently.'],
+['Hamsa · the divine swan','हंसः','Hamsa avatar: a majestic divine swan, wings raised wide like a dancer\'s arms, neck curved in an S, painted in a few sweeping black ink strokes with the white body left as bare paper; a small gold kirita crown and gold Kaustubha jewel on its breast, a gold Vedic palm-leaf scroll held in its beak; a single swirling ink ripple of water beneath it.','A soft ink ripple spreads under the swan; its raised wings beat once, slowly, feathers trailing ink droplets; the gold crown glints.'],
+['Kurma · the tortoise','कूर्मश्च','Kurma avatar: four-armed Vishnu rising from the shell of a giant tortoise, lower body merging into the tortoise; the shell painted as heavy black ink with gold rim lines; upper hands hold a gold conch and a gold Sudarshana chakra, lower hands in blessing; the churning rope of Vasuki as one curling ink stroke around the shell.','The tortoise turns slowly; the ink serpent-rope coils once around the shell; Vishnu\'s arms sway gently as if dancing.'],
+['Matsya · the fish','मत्स्यश्च','Matsya avatar: Vishnu as a half-fish, upper body four-armed with gold crown, holding a gold conch and chakra, lower body a great fish tail in one thick curving black ink stroke with gold fin tips, leaping up in an arc; ink splash droplets around like water.','The fish tail sweeps in a wide arc trailing ink droplets like water; the figure leaps and settles; gold glints on the crown.'],
+['Varaha · the boar','वराहो','Varaha avatar: muscular boar-headed Vishnu, body in powerful black ink strokes, gold tusks, gold crown and ornaments, lifting Bhudevi (the Earth) as a small gold-and-ink globe balanced on his tusks; a bold dry-brush stroke of churned ocean at his feet.','Varaha strides forward and lifts the gold Earth higher on his tusks; ink splashes kick up at his feet.'],
+['Narasimha · the man-lion','नरसिंहश्च','Narasimha avatar: lion-headed Vishnu in a fierce dance pose, a huge wild mane of flying black ink brushstrokes, gold crown, gold claws, gold ornaments, eyes blazing gold; four arms flung outward, one leg raised; ink sparks bursting around him.','The mane flares outward in flying ink strokes; Narasimha roars and stamps one foot, sending ink sparks outward.'],
+['Vamana · the dwarf','वामनो','Vamana avatar: small young Brahmin boy Vishnu with gentle smile, sacred thread, gold earrings, saffron-gold dhoti, tuft of hair, holding a big black-ink parasol (chhatra) with gold ribs over his shoulder and a gold kamandalu; standing on a single ink ground stroke.','Vamana takes one slow step forward; the parasol tilts and its ribs catch a gold glint; a breeze moves the dhoti.'],
+['Parashurama · Rama with the axe','राम एव च','Parashurama avatar: rugged sage-warrior Vishnu with tall matted hair knot, flowing beard, rudraksha beads, bare muscular chest in bold ink, white dhoti in sweeping strokes, striding forward with a large gold parashu axe held at his side.','Parashurama strides forward; he swings the gold axe in a slow arc that leaves a gold ink trail behind it.'],
+['Sri Rama · son of Dasharatha','रामो दाशरथिश्चैव','Sri Rama avatar: graceful prince Vishnu with gold kirita crown, indigo-blue skin touch, ink-black flowing hair, gold armlets and necklace, drawing a great gold-tipped bow in a classic archer pose, arrow aimed sideways, pitambara dhoti in gold brush.','Rama draws the bowstring back fully and holds; the arrow tip glints gold; his hair and dhoti ripple.'],
+['Krishna · Sātvata','सात्वतः','Krishna avatar: young Krishna with indigo-blue skin touch, a single peacock feather painted in ink and gold in his crown, playing a gold flute, hips swayed in tribhanga pose, flowing black hair, vaijayanti garland in ink, yellow-gold pitambara dhoti in loose brush strokes.','Krishna sways in tribhanga as he plays; gold musical swirls drift from the flute; the peacock feather and garland sway.'],
+['Kalki · the rider','कल्किरेव च','Kalki avatar: warrior Vishnu with gold crown and long flowing ink-black hair, raising a gold sword high, riding a rearing white horse painted with minimal ink outlines and bare paper body, its mane and tail in grey dry-brush; gold reins and saddle.','The white horse rears and lands; Kalki raises the gold sword higher; hair and mane stream back in ink strokes.']];
+const FIN=`Maha Vishnu stands still in blessing, the lower right hand in abhaya mudra; the gold halo slowly brightens, the chakra turns once, a soft ring of gold dust settles around him and Adishesha's hoods sway gently. No transformation, no ink swirl; end on a calm, fully formed Maha Vishnu.`;
+const ord=['AV00','AV01','AV02','AV03','AV04','AV05','AV06','AV07','AV08','AV09','AV10'];const K=ord.length;
+const one=i=>`${ord[i]}. ${S[i][2]}`;
+const all=()=>`Paint 11 images for a lyric video, one at a time, in this order: ${ord.join(', ')}. All eleven must look like one series: same paper, same brush style, same size and centred position of the figure.\n\n${STYLE}\n\n${CAST}\n\n`+S.map((s,i)=>`${s[0]}\n${one(i)}`).join('\n\n')+`\n\nAs you paint each image, show it here in the chat with its ID as the caption (for example AV01). When all 10 are done, put them in one zip file named Avatara_Ink.zip, with every image named by its ID, like AV01.png.`;
+const MOTION=`MOTION: Avatara Ink. 5-second clip from the picture(s) named. Keep the exact sumi-ink, gold and cream-paper look; no new colours, no camera cuts, no text. Seconds 0 to 3: the avatar is fully visible and clearly readable, moving gracefully like a slow devotional dance. Motion is smooth and clean like premium hand-drawn 2D animation, never jittery. Seconds 3 to 4.5: a single elegant black ink brush stroke sweeps in a circle around the figure, the figure dissolves into flowing ink and gold dust that swirls, and the swirl settles into the next avatar (the end picture), standing in the same centred position. Seconds 4.5 to 5: the new avatar holds still, fully formed. Plain cream paper stays still behind.`;
+const nm=i=>S[i][0].split(' ·')[0];
+const vone=i=>{if(i===K)return `AV00-finale clip (animate the picture AV00 only, no transformation): ${FIN}`;const n=(i+1)%K;return `${ord[i]}→${ord[n]} clip (first frame ${ord[i]}, last frame ${ord[n]}): ${S[i][3]} Then the ink swirl transforms ${nm(i)} into ${nm(n)}.`};
+const vall=()=>`Animate the 11 pictures (AV00 to AV10) into 12 video clips, one at a time, in order. Each of the first 11 clips starts on one picture and ends on the next: Maha Vishnu becomes Hamsa, each avatar becomes the next, and Kalki becomes Maha Vishnu again. The 12th clip is a short blessing finale on AV00 alone.\n\n${MOTION}\n\n`+[...S.map((_,i)=>vone(i)),vone(K)].join('\n\n')+`\n\nAs each clip is made, show it here in the chat with its name as the caption (for example AV00-AV01). When all 12 are done, put them in one zip file named Avatara_Ink_clips.zip, with every clip named like AV00-AV01.mp4 and AV00-finale.mp4.`;
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const L=document.getElementById('list'),VL=document.getElementById('vlist');
+L.innerHTML=S.map((s,i)=>`<div class="shot"><h3><span>${ord[i]}</span> · ${esc(s[0])}</h3><p class="ly">${esc(s[1])}</p><div class="piece"><span class="id">${ord[i]}</span><p>${esc(s[2])}</p><button data-i="${i}">Copy</button></div></div>`).join('');
+VL.innerHTML=[...S.map((s,i)=>`<div class="shot"><h3>${esc(nm(i))} → ${esc(nm((i+1)%K))}</h3><div class="piece"><span class="id">${ord[i]}→${ord[(i+1)%K]}</span><p>${esc(s[3])} Ink swirl into ${esc(nm((i+1)%K))}.</p><button data-i="${i}">Copy</button></div></div>`),`<div class="shot"><h3>Finale · Maha Vishnu blessing</h3><div class="piece"><span class="id">AV00-finale</span><p>${esc(FIN)}</p><button data-i="${K}">Copy</button></div></div>`].join('');
+const TM=[['Maha Vishnu','',0,2.63],['Hamsa','हंसः',2.63,3.93],['Kurma','कूर्मश्च',3.93,6.02],['Matsya','मत्स्यश्च · प्रादुर्भावा द्विजोत्तम',6.02,16.29],['Varaha','वराहो',16.29,18.91],['Narasimha','नरसिंहश्च',18.91,23.13],['Vamana','वामनो',23.13,26.41],['Parashurama','राम एव च',26.41,30.16],['Sri Rama','रामो दाशरथिश्चैव',30.16,36.99],['Krishna','सात्वतः',36.99,39.5],['Kalki','कल्किरेव च',39.5,43],['Maha Vishnu','',43,45]];
+const f=v=>v.toFixed(1);document.getElementById('tlist').innerHTML='<table class="tm"><thead><tr><th>Avatar</th><th>On screen</th><th>45 s</th><th>1.5× (30 s)</th></tr></thead><tbody>'+TM.map(t=>`<tr><td>${esc(t[0])}</td><td class="dv">${esc(t[1])||'—'}</td><td>${f(t[2])}–${f(t[3])}</td><td>${f(t[2]/1.5)}–${f(t[3]/1.5)}</td></tr>`).join('')+'</tbody></table>';
+async function copy(t,b){const o=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied';b.classList.add('ok')}catch(e){b.textContent='Copy failed'}setTimeout(()=>{b.textContent=o;b.classList.remove('ok')},1600)}
+L.addEventListener('click',e=>{const b=e.target.closest('button');if(b)copy(`${STYLE}\n\n${CAST}\n\n${one(+b.dataset.i)}`,b)});
+VL.addEventListener('click',e=>{const b=e.target.closest('button');if(b)copy(`${MOTION}\n\n${vone(+b.dataset.i)}`,b)});
+const gem=()=>`You are painting a series of 11 images for a devotional lyric video about the avatars of Lord Vishnu. Read this whole brief first.
+
+HOW WE WORK:
+- Paint ONLY the first image (AV00) now, then stop and wait.
+- Each time I type "next", paint the next image in the list below, one image per reply.
+- Every image must match AV00 exactly in style: same cream paper, same brush weight, same gold, same figure size and same centred position, so all 11 look like one series by one painter. Use the images you have already made in this chat as the style reference.
+- Caption every image with its ID only (for example AV00).
+- If I type "redo", paint the same image again with the same prompt. If I type "redo:" followed by a note, apply the note.
+- After AV10, reply "All 11 done".
+
+${STYLE}
+
+${CAST}
+
+THE 11 IMAGES, in order:
+
+`+S.map((s,i)=>`${s[0]}\n${one(i)}`).join('\n\n')+`
+
+Start now with AV00 only.`;
+document.getElementById('gem').addEventListener('click',e=>copy(gem(),e.currentTarget));
+document.getElementById('all').addEventListener('click',e=>copy(all(),e.currentTarget));
+document.getElementById('allv').addEventListener('click',e=>copy(vall(),e.currentTarget));
+}
+</script>
+</body></html>
