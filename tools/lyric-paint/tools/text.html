@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style id="fonts"></style>
+<style>
+html,body{margin:0;background:transparent;overflow:hidden}
+#box{position:absolute;left:0;top:0;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+.l{white-space:nowrap;text-align:center}
+</style></head>
+<body><div id="box"><div id="a" class="l"></div><div id="b" class="l"></div></div>
+<script>
+// Renders one lyric pair. All settings come in the URL query (JSON in ?p=...).
+const p = JSON.parse(decodeURIComponent(new URLSearchParams(location.search).get("p")));
+document.getElementById("fonts").textContent =
+  `@font-face{font-family:A;src:url("${p.font_a}")} @font-face{font-family:B;src:url("${p.font_b}")}`;
+const W = p.w;
+function style(el, txt, fam, size, color, sp, upper) {
+  el.textContent = upper ? txt.toUpperCase() : txt;
+  Object.assign(el.style, {fontFamily: fam, fontSize: size + "px", color, letterSpacing: sp + "px",
+    textShadow: `0 0 10px ${p.glow}, 0 0 22px ${p.glow}`});
+}
+async function go() {
+  await document.fonts.load(`20px A`); await document.fonts.load(`20px B`);
+  const a = document.getElementById("a"), b = document.getElementById("b");
+  style(a, p.a || "", "A", p.size_a, p.color_a, p.spacing_a, p.upper_a);
+  style(b, p.b || "", "B", p.size_b, p.color_b, p.spacing_b, p.upper_b);
+  for (const [el, k] of [[a, "size_a"], [b, "size_b"]]) {     // shrink to fit 86% width
+    let s = p[k]; while (el.scrollWidth > W * 0.86 && s > 24) { s -= 2; el.style.fontSize = s + "px"; }
+  }
+  if (!p.a) a.style.display = "none"; if (!p.b) b.style.display = "none";
+}
+go();
+</script></body></html>

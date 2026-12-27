@@ -1,0 +1,20 @@
+{
+  "audio": "Avatara Ink chant 45s.mp3",
+  "speed": 1.0,
+  "out": "Avatara Ink Reel.mp4",
+  "workdir": "work",
+  "segments": [
+    {"image": "AV00.png", "at": 0,     "dev": "",                  "name": "Sri Maha Vishnu"},
+    {"image": "AV01.png", "at": 2.63,  "dev": "हंसः",              "name": "Hamsa Avatar"},
+    {"image": "AV02.png", "at": 3.93,  "dev": "कूर्मश्च",           "name": "Kurma Avatar"},
+    {"image": "AV03.png", "at": 6.02,  "dev": "मत्स्यश्च",          "name": "Matsya Avatar", "dev2": "प्रादुर्भावा द्विजोत्तम", "at2": 10.64},
+    {"image": "AV04.png", "at": 16.29, "dev": "वराहो",             "name": "Varaha Avatar"},
+    {"image": "AV05.png", "at": 18.91, "dev": "नरसिंहश्च",          "name": "Narasimha Avatar"},
+    {"image": "AV06.png", "at": 23.13, "dev": "वामनो",             "name": "Vamana Avatar"},
+    {"image": "AV07.png", "at": 26.41, "dev": "राम एव च",          "name": "Parasurama Avatar"},
+    {"image": "AV08.png", "at": 30.16, "dev": "रामो दाशरथिश्चैव",    "name": "Sri Rama Avatar"},
+    {"image": "AV09.png", "at": 36.99, "dev": "सात्वतः",            "name": "Krishna Avatar"},
+    {"image": "AV10.png", "at": 39.50, "dev": "कल्किरेव च",         "name": "Kalki Avatar"},
+    {"image": "AV00.png", "at": 43.0,  "dev": "",                  "name": "Sri Maha Vishnu"}
+  ]
+}

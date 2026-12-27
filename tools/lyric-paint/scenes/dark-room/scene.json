@@ -1,0 +1,13 @@
+{
+  "title": "Dark room, man in armchair with whiskey and cigarette, lantern, moonlit window",
+  "size": [1080, 1920],
+  "stages": 7,
+  "bg": "#0b0d16",
+  "lamps": [{"x": 740, "y": 1345, "r": 760, "color": [1.0, 0.62, 0.25], "core": 120, "from_stage": 6, "flicker": 1.0, "fade_end": 0.45}],
+  "glows": [{"x": 800, "y": 460, "r": 520, "color": [0.35, 0.5, 0.9], "strength": 0.06, "pulse": 0.08}],
+  "smoke": [{"x": 212, "y": 1216, "from_stage": 5, "ember": true}],
+  "particles": {"type": "dust", "count": 70},
+  "push": {"x": 430, "y": 1180, "amount": 0.08},
+  "vignette": 0.65,
+  "lyrics": {"y": 1520}
+}
