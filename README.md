@@ -32,6 +32,7 @@ The lo-fi song-video skills, `lyric-poster-video` and `stereo-3d-video` use the 
 
 | Skill | What it does |
 |---|---|
+| [`/living-ink-lyric-video`](skills/living-ink-lyric-video/README.md) | Make a Living Ink lyric video: hand-drawn ink posters on one flat paper colour per mood (mass, romance, melody, sad, folk), that move and turn into each other with the song. |
 | [`/lyric-parallax-video`](skills/lyric-parallax-video/README.md) | Make a Lyric Parallax song video: painted scenes split into character and background layers, a gentle 2.5D camera push, handwritten lyrics timed to the vocals. |
 | [`/lyric-portal-video`](skills/lyric-portal-video/README.md) | Make a Lyric Portal song video: Lyric Parallax scenes that flow into each other through windows, mirrors, sky, leaves or mist, ending on an album-cover pull-back. |
 | [`/one-word-lyric-video`](skills/one-word-lyric-video/README.md) | Make a "One word at a time" lyric video - a moody painted city in one colour grade, one big tall serif word per beat in the empty sky, and window lights switching on and off to the beat. |

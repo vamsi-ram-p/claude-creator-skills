@@ -1,0 +1,249 @@
+{
+ "slug": "mysong",
+ "title": "My Song",
+ "characters": [
+  {
+   "id": "him",
+   "sheet": "sheet_him",
+   "name": "THE MAN",
+   "look": "an adult man in his mid-twenties with soft wavy black hair falling to one eyebrow, light stubble, a kind long face; a loose cream cotton kurta with sleeves rolled to the elbow, dark blue-black jeans, a brown leather wristwatch on the left wrist, brown sandals. No glasses, no jacket."
+  },
+  {
+   "id": "her",
+   "sheet": "sheet_her",
+   "name": "THE WOMAN",
+   "look": "an adult woman in her mid-twenties with big dark eyes, a small black bindi and very long black hair in one loose braid over her left shoulder with a few white jasmine flowers; a cream kurta to the knee with a thin crimson border, slim dark trousers, small silver bell earrings, thin crimson bangles on both wrists, and a long light crimson dupatta that always floats behind her."
+  }
+ ],
+ "heights": "She is half a head shorter than he is.",
+ "sections": [
+  {
+   "name": "Part 1",
+   "start": 25.0,
+   "end": 66.0,
+   "paper": "dusty rose",
+   "paper_hex": "#F4B2B2",
+   "accent": "deep crimson",
+   "accent_hex": "#B01030",
+   "mood": "romance",
+   "font": "Kaushan Script",
+   "change_seconds": 1.35,
+   "change_frames": 33,
+   "live": true
+  },
+  {
+   "name": "Part 2",
+   "start": 126.98,
+   "end": 148.75,
+   "paper": "misty blue",
+   "paper_hex": "#96BED4",
+   "accent": "crimson",
+   "accent_hex": "#B01030",
+   "mood": "melody",
+   "font": "Bad Script",
+   "change_seconds": 2.0,
+   "change_frames": 49,
+   "live": true
+  }
+ ],
+ "pictures": [
+  {
+   "n": 1,
+   "at": 25.0,
+   "title": "Open eyes",
+   "who": "both",
+   "scene": "Her two eyes, wide open, fill the picture from edge to edge in its lower half: long lashes, thick brows, the small bindi between them, fine pen strokes in the dark irises. In the shine of each iris stands the tiny figure of him, looking up. A few jasmine petals float past.",
+   "move": "She blinks once, slowly. The shine in her irises trembles, the tiny figure tilts his head, the petals drift down.",
+   "change": "Her eyelids close softly, the long dark lashes curve together and become a thin crescent moon."
+  },
+  {
+   "n": 2,
+   "at": 27.5,
+   "title": "Dreams from closed eyes",
+   "who": "him",
+   "scene": "A big cream crescent moon lies low like a hammock. He sleeps in its curve, one arm hanging down, smiling. From his closed eyes a long river of folded paper birds, paper boats and small stars streams out, curls once around the moon and flies off past the right edge, the nearest birds large.",
+   "move": "The moon rocks gently, his hanging hand sways, his chest rises and falls, the paper birds flap softly and the river of dreams keeps flowing.",
+   "change": "The paper birds glide together, wing over wing, and become the folds of a tall crimson curtain."
+  },
+  {
+   "n": 3,
+   "at": 29.8,
+   "title": "Behind the curtain",
+   "who": "both",
+   "scene": "Two gigantic crimson curtains fall from just below the empty top area to the floor. She stands small between them and draws one open with both hands, looking in with wide, surprised eyes. In the bright cream gap stands he, real and full size, just as surprised, one hand half raised in a shy greeting.",
+   "move": "The heavy curtain folds sway, her braid and dupatta swing, he slowly lifts his hand in greeting and both blink.",
+   "change": "The crimson curtain slips down, gathers itself like silk and rounds into a huge soft heart that lifts into the air on a string."
+  },
+  {
+   "n": 4,
+   "at": 32.4,
+   "title": "The heart that won't listen",
+   "who": "him",
+   "scene": "A huge, simple, rounded crimson heart, light as a balloon and drawn with crosshatching, floats up to the right on a long string. He holds the string with both hands and digs his heels into the ground, body leaning far back, but his feet already leave the grass. His face is half helpless, half laughing.",
+   "move": "The heart sways and tugs in the wind, the string tightens, he slides a little and his kurta and hair flutter.",
+   "change": "The heart sinks and shrinks into a warm glowing lantern, and its string stretches out into a long winding path."
+  },
+  {
+   "n": 5,
+   "at": 34.9,
+   "title": "The lantern ahead",
+   "who": "both",
+   "scene": "A winding cream path runs from the bottom edge far up between dark hills. In front, medium size, she walks ahead with a round glowing paper lantern on a stick, turning her head back to him with a smile, dupatta floating wide behind her. Behind her he follows, smaller, one hand stretched towards the end of the dupatta.",
+   "move": "The lantern swings and its light rings pulse, the dupatta ripples like water, she takes one slow step and he reaches a little further.",
+   "change": "The round light of the lantern opens wider and wider until it is one great pale disc behind her."
+  },
+  {
+   "n": 6,
+   "at": 37.6,
+   "title": "The turning light",
+   "who": "her",
+   "scene": "A gigantic pale cream disc of light, ringed by fine ink rays, stands behind her like a full moon. In front of it she turns slowly on her toes, arms open, the crimson dupatta drawing a big spiral around her body from her feet to just above her head, braid flying outwards.",
+   "move": "She turns slowly on her toes, the crimson spiral keeps winding around her, tiny sparks of dust circle in the light.",
+   "change": "The spiral of cloth flattens into dark rings, and the pale disc becomes the glass of a giant camera lens."
+  },
+  {
+   "n": 7,
+   "at": 40.1,
+   "title": "In the lens",
+   "who": "both",
+   "scene": "A gigantic old film camera lens faces us and fills the lower three quarters: dark metal rings, thick glass with crosshatched reflections. Inside the glass, large and clear, is her laughing face with jasmine in her hair. Behind and above the lens, small, he looks over the top of the camera with an open mouth, having forgotten to press the button.",
+   "move": "A gleam slides across the glass, the dark rings turn a little, she laughs and tucks hair behind her ear, he lowers his eyes to her.",
+   "change": "The dark rings of the lens spread and lift like the ribs of an umbrella opening above them."
+  },
+  {
+   "n": 8,
+   "at": 42.6,
+   "title": "Under one umbrella",
+   "who": "both",
+   "scene": "A single huge crimson umbrella, seen a little from below, stretches from the left edge to the right edge just under the empty top area. Under it the two stand face to face, large, from the waist up in profile, a hand's width apart, looking into each other's eyes for the first time. Long straight ink lines of rain fall outside the umbrella and splash at the bottom.",
+   "move": "The rain falls steadily, drops run off the umbrella's edge, both blink slowly and her earring swings.",
+   "change": "The umbrella tips over, turns upside down and settles as a round boat on dark rippling water."
+  },
+  {
+   "n": 9,
+   "at": 45.2,
+   "title": "The umbrella boat",
+   "who": "him",
+   "scene": "He lies alone in the upside-down crimson umbrella, which floats like a small round boat in the middle of a wide dark lake drawn in fine curved ink lines. Knees up, one hand trailing in the water, he looks up with an empty, dreamy face. Big calm rings spread from the boat to all edges.",
+   "move": "The boat rocks slowly and turns a little, rings spread over the water, his fingers draw a small wave.",
+   "change": "The dark water rises gently over him and its ripples become the folds of a heavy blanket of night."
+  },
+  {
+   "n": 10,
+   "at": 48.1,
+   "title": "Blanket of night",
+   "who": "him",
+   "scene": "A colossal bed fills the lower three quarters. Its blanket is the night sky itself: solid black ink with cream stars and one thin moon, falling in huge folds to the bottom edge. Only his sleeping head and one hand show, tiny, on a big cream pillow at the top of the bed.",
+   "move": "The night blanket rises and falls with his breath, the stars twinkle one after another, his fingers twitch.",
+   "change": "A hand takes the corner of the night blanket and lifts it, and warm light pours in from below."
+  },
+  {
+   "n": 11,
+   "at": 50.4,
+   "title": "She lifts the night",
+   "who": "both",
+   "scene": "On the right she stands, large, and pulls the black starry blanket of night aside with both hands like a sheet. Behind the lifted cloth is bright cream light with fine rays, falling on him. He sits up on the left, hair messy, one hand shading his eyes, beginning to smile. Loose stars roll off the cloth like beads.",
+   "move": "The cloth of night waves in her hands, the light rays shimmer, stars roll down, he lowers his hand and smiles.",
+   "change": "The bright gap spreads into a wide horizon, and a great crimson sun climbs out of it."
+  },
+  {
+   "n": 12,
+   "at": 53.4,
+   "title": "First dawn",
+   "who": "both",
+   "scene": "A gigantic crimson sun, almost as wide as the picture, rises behind a dark curved hill. On the hilltop the two stand side by side, small, seen from behind, her dupatta and his kurta blowing to the left. She points at the sun. A line of birds crosses it, and grass and small flowers stand along the hill in fine ink.",
+   "move": "The sun climbs slightly, the grass and the dupatta bend in the breeze, the birds flap slowly across the sun.",
+   "change": "The crimson sun gathers a dark centre and fine rays and becomes the iris of a giant eye."
+  },
+  {
+   "n": 13,
+   "at": 56.4,
+   "title": "The dawn in his eye",
+   "who": "both",
+   "scene": "One gigantic eye of his fills the lower three quarters: heavy brow, long lashes, fine lines in the skin. The iris is the round crimson sun with fine rays. In the dark pupil she stands, small and bright, her dupatta flowing out over the lower eyelid like a tear of joy.",
+   "move": "The iris glows and its rays turn slowly, the lashes tremble, the dupatta flows over the eyelid, the pupil widens a little.",
+   "change": "The eyelid closes, its lashes stretch down into two long ropes, and the curve of the lid becomes the moon above a swing."
+  },
+  {
+   "n": 14,
+   "at": 58.2,
+   "title": "Swing from the moon",
+   "who": "both",
+   "scene": "A big cream crescent moon hangs just below the empty top area. Two long ropes wound with jasmine come down from its tips and carry a wooden swing. The two sit on it side by side, medium size, shoulders touching, legs stretched forward, hair and dupatta flying back. Paper boats and small stars float around them like water.",
+   "move": "The swing moves gently forward and back, the dupatta and braid trail after it, the paper boats bob and the stars twinkle.",
+   "change": "The paper boats unfold one by one and lay themselves together into the pages of a giant open book."
+  },
+  {
+   "n": 15,
+   "at": 60.7,
+   "title": "Out of the page",
+   "who": "both",
+   "scene": "A colossal open book lies across the lower half, its cream pages curling at the edges. She steps up out of the right page: from the knees down she is still a thin unfinished pen sketch on the paper, from the knees up she is real, full of ink and crimson. He kneels on the left page and takes her hand in both of his, amazed.",
+   "move": "The page edges lift and settle, the sketch lines around her feet keep drawing themselves, she squeezes his hand, he breathes in.",
+   "change": "The pages fold themselves up between the two of them and slim down to one thin crimson thread."
+  },
+  {
+   "n": 16,
+   "at": 63.3,
+   "title": "The thread",
+   "who": "both",
+   "scene": "Close view. Her profile looks in from the left, his profile from the right, both cut off by the edges, eyes lowered, small smiles. Between them, large in the middle, their two raised hands with palms almost touching. A thin crimson thread is tied around both little fingers and its loose loop hangs in the shape of a heart.",
+   "move": "The thread sways and tightens a little, their fingers move closer, both breathe and slowly lift their eyes to each other.",
+   "change": ""
+  },
+  {
+   "n": 17,
+   "at": 126.98,
+   "title": "Two far islands",
+   "who": "both",
+   "scene": "A vast calm sea of fine curved ink lines fills the picture. He sits on a tiny rock island at the bottom left, she sits on another tiny island far away at the upper right, just below the empty top area. A single, very long, thin crimson thread runs from his hand over all the waves to hers.",
+   "move": "The waves roll slowly, the long thread sways above the water, his kurta and her dupatta move in the wind.",
+   "change": "The waves rise higher and stiffen into tall grey figures that lean their heads together."
+  },
+  {
+   "n": 18,
+   "at": 129.98,
+   "title": "What the world says",
+   "who": "both",
+   "scene": "A dense wall of very tall, faceless figures in long coats, drawn only in grey-blue and black ink lines, stands in the middle and whispers, heads bent together. At the bottom, small, he looks up from the left side and she from the right side, separated by the crowd. The crimson thread slips between the figures' feet from him to her.",
+   "move": "The tall figures sway and lean to whisper, their coats shift, the thread between their feet glints and pulls gently.",
+   "change": "The tall figures thin out into birds and lift away, and the empty ground between the two begins to fold like paper."
+  },
+  {
+   "n": 19,
+   "at": 132.74,
+   "title": "The fold",
+   "who": "both",
+   "scene": "The whole landscape is one giant sheet of paper with hills, roads and sea drawn on it. It is folded up in the middle like a letter, so its two far ends stand close together. On the left end stands he, on the right end she, medium size, leaning over the deep fold, foreheads touching, eyes closed, holding hands. The crimson thread lies in a loose curl in the valley of the fold.",
+   "move": "The paper hills shift and settle, the edges tremble in the breeze, the thread uncurls a little, both lean closer.",
+   "change": "The two halves of the paper close around them, turn and become the outline of her face in profile."
+  },
+  {
+   "n": 20,
+   "at": 137.2,
+   "title": "The light inside her",
+   "who": "both",
+   "scene": "A colossal profile of her head and shoulders fills the picture, facing right, eyes closed, drawn only as a dark outline with solid black hair that flows down to the bottom edge. Inside her chest, as in a small room, he sits cross-legged beside one round glowing crimson lantern and warms his hands.",
+   "move": "The lantern flickers and its rings of light pulse like a heartbeat, he rubs his hands together, her shoulders rise and fall, her hair flows.",
+   "change": "The lantern's glow breaks into many small lights that rise and settle as leaves on a great tree."
+  },
+  {
+   "n": 21,
+   "at": 142.9,
+   "title": "The memory tree",
+   "who": "him",
+   "scene": "A huge old banyan tree fills the picture. Instead of leaves it carries hundreds of small letters and photographs, each with only a tiny ink sketch on it: an umbrella, a swing, a boat, a lantern, two hands. He sits small between the roots, holds one letter against his chest and looks up. A few letters fall. One crimson ribbon hangs from a branch.",
+   "move": "The letters flutter like leaves in a slow wind, two of them sail down past him, the ribbon waves, he presses the letter closer.",
+   "change": "The letters loosen from the branches and stream together into one long, soft breath of air."
+  },
+  {
+   "n": 22,
+   "at": 146.7,
+   "title": "The breath",
+   "who": "both",
+   "scene": "Close profile of his face on the left, eyes closed, lips slightly open, large. His breath flows out to the right as a long, soft swirl of fine cream and crimson lines that grows wider, and inside the swirl she walks towards us, medium size, dupatta melting into the breath, smiling. The last letters and jasmine petals float in it.",
+   "move": "The breath streams on in slow curls, his chest and shoulders rise and fall, she comes one step closer, petals turn in the air.",
+   "change": ""
+  }
+ ]
+}
